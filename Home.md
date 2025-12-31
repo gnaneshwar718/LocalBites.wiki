@@ -8,7 +8,7 @@ This wiki is the **central navigation hub** for all development, contribution an
 
 | Page | Purpose |
 |------|---------|
-| [Environment Requirements](../../wiki/Environment-Requirements) | System prerequisites, tools and setup instructions |
+| [Environment Requirements](../../LocalBites/wiki/Environment-Requirements) | System prerequisites, tools and setup instructions |
 | [Development Workflow](../../wiki/Development-Workflow) | Standard development lifecycle and coding process |
 | [Testing Strategy](../../wiki/Testing-Strategy) | Testing structure, tools and best practices |
 | [Commit Message Guidelines](../../wiki/Commit-Message-Guidelines) | Conventional Commit standards enforced in the project |
