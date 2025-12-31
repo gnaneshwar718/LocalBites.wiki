@@ -22,3 +22,12 @@ This page lists all **system prerequisites, tools and setup instructions** neede
    ```bash
    git clone https://github.com/gnaneshwar718/LocalBites.git
    cd LocalBites
+2. Switch Node version using NVM:
+   ```bash
+   nvm use
+3. Install dependencies:
+   ```bash
+   npm install
+4. Open public/index.html in your browser to verify the app works.
+
+
