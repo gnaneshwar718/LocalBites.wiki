@@ -9,12 +9,12 @@ This wiki is the **central navigation hub** for all development, contribution an
 | Page | Purpose |
 |------|---------|
 | [Environment Requirements](../../LocalBites/wiki/Environment-Requirements) | System prerequisites, tools and setup instructions |
-| [Development Workflow](../../wiki/Development-Workflow) | Standard development lifecycle and coding process |
-| [Testing Strategy](../../wiki/Testing-Strategy) | Testing structure, tools and best practices |
-| [Commit Message Guidelines](../../wiki/Commit-Message-Guidelines) | Conventional Commit standards enforced in the project |
-| [Pre-commit Validation](../../wiki/Pre-commit-Validation) | Automated checks executed before every commit |
-| [Continuous Integration](../../wiki/Continuous-Integration) | CI/CD pipeline using GitHub Actions |
-| [Contribution Guide](../../wiki/Contribution-Guide) | Step-by-step guide to contributing code |
+| [Development Workflow](../../LocalBites/wiki/Development-Workflow) | Standard development lifecycle and coding process |
+| [Testing Strategy](../../LocalBites/wiki/Testing-Strategy) | Testing structure, tools and best practices |
+| [Commit Message Guidelines](../../LocalBites/wiki/Commit-Message-Guidelines) | Conventional Commit standards enforced in the project |
+| [Pre-commit Validation](../../LocalBites/wiki/Pre-commit-Validation) | Automated checks executed before every commit |
+| [Continuous Integration](../../LocalBites/wiki/Continuous-Integration) | CI/CD pipeline using GitHub Actions |
+| [Contribution Guide](../../LocalBites/wiki/Contribution-Guide) | Step-by-step guide to contributing code |
 
 
 
